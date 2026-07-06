@@ -59,24 +59,31 @@ function Body() {
   });
 
   return (
-    <div className={styles.container}>
-      <p className={styles.heading}>Resume Builder</p>
+    <div id="resume-builder" className={styles.container}>
+      <p className={styles.heading}>Build Your Resume</p>
+
+      <p className={styles.subHeading}>
+        Fill in your details and create a professional resume with live preview.
+      </p>
+
       <div className={styles.toolbar}>
         <ReactToPrint
           trigger={() => (
             <button>
-              Download <ArrowDown />
+              Download Resume <ArrowDown size={18} />
             </button>
           )}
           content={() => resumeRef.current}
         />
       </div>
+
       <div className={styles.main}>
         <Editor
           sections={sections}
           information={resumeInformation}
           setInformation={setResumeInformation}
         />
+
         <Resume
           ref={resumeRef}
           sections={sections}
@@ -88,4 +95,3 @@ function Body() {
 }
 
 export default Body;
-

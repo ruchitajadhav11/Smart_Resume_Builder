@@ -1,5 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7fb;
+  font-family: "Poppins", sans-serif;
+}
+
 .App {
+  min-height: 100vh;
+  padding: 30px;
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 30px;
 }

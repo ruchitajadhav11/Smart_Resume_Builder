@@ -1,6 +1,6 @@
 # CV Creator
 
-A React-based resume builder application that allows users to create their resumes by entering personal details, work experience, skills, education, projects, and achievements.
+A modern Resume Builder application built with **React.js** that helps users create professional resumes with a live preview. Users can easily enter their personal details, education, work experience, projects, skills, achievements, and download their resume as a PDF.
 
 ## Features
 
@@ -16,4 +16,3 @@ A React-based resume builder application that allows users to create their resum
 - CSS3: Styling language for designing the application layout and appearance.
 - JavaScript: Programming language for implementing application logic.
 
-Live Demo : https://cv-creator-shravya-ns-projects.vercel.app/
